@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de prestamos</title>
+    <link rel="stylesheet" href="ejercicio1.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Calculadora de prestamos</h1>
+
+        <form id="formulario" novalidate>
+            <ul id="errores"></ul>
+
+            <label for="cantidad">Cantidad del prestamo</label>
+            <input type="number" id="cantidad" step="0.01" placeholder="10000">
+
+            <label for="anos">Anos de pago</label>
+            <input type="number" id="anos" step="1" placeholder="5">
+
+            <label for="interes">Interes anual (%)</label>
+            <input type="number" id="interes" step="0.01" placeholder="12">
+
+            <button type="submit">Calcular</button>
+        </form>
+
+        <div id="resultado" class="oculto">
+            <div class="fila"><span>Cuota mensual</span><span id="cuotaMensual"></span></div>
+            <div class="fila"><span>Cantidad de cuotas</span><span id="cantidadCuotas"></span></div>
+            <div class="fila"><span>Total pagado</span><span id="totalPagado"></span></div>
+            <div class="fila"><span>Total de intereses</span><span id="totalIntereses"></span></div>
+        </div>
+    </div>
+
+    <script src="ejercicio1.js"></script>
+</body>
+</html>

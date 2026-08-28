@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora salarial El Salvador</title>
+    <link rel="stylesheet" href="ejercicio_02.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Calculadora salarial</h1>
+        <p class="subtitulo">Deducciones y salario neto mensual en El Salvador</p>
+
+        <form id="formulario" novalidate>
+            <ul id="errores"></ul>
+
+            <label for="salarioBruto">Salario bruto mensual (US$)</label>
+            <input type="number" id="salarioBruto" step="0.01" placeholder="1000.00">
+
+            <button type="submit">Calcular</button>
+        </form>
+
+        <div id="resultado" class="oculto">
+            <div class="fila"><span>Salario bruto</span><span id="salidaBruto"></span></div>
+            <div class="fila"><span>AFP (7.25%)</span><span id="salidaAfp"></span></div>
+            <div class="fila"><span>ISSS (3%, tope $30.00)</span><span id="salidaIsss"></span></div>
+            <div class="fila"><span>Base imponible</span><span id="salidaBase"></span></div>
+            <div class="fila"><span>Renta</span><span id="salidaRenta"></span></div>
+            <div class="fila"><span>Total de descuentos</span><span id="salidaDescuentos"></span></div>
+            <div class="fila total"><span>Salario neto</span><span id="salidaNeto"></span></div>
+        </div>
+    </div>
+
+    <script src="ejercicio_02.js"></script>
+</body>
+</html>
